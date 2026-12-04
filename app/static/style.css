@@ -1,0 +1,52 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+:root{--bg:#f4f6fb;--panel:#fff;--ink:#172033;--muted:#7c879b;--line:#e8ecf3;--accent:#5b63e8;--accent2:#eceeff;--green:#168765;--red:#d34d61;--shadow:0 10px 35px rgba(27,39,75,.06)}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:14px Inter,Arial,sans-serif}button,input,select,textarea{font:inherit}button{cursor:pointer;border:0}.loading{padding:40px;font-size:24px;font-weight:800}.auth-wrap{min-height:100vh;display:grid;place-items:center;background:radial-gradient(circle at 20% 20%,#e7e9ff,transparent 35%),var(--bg)}.auth-card{width:min(420px,calc(100% - 32px));background:white;padding:38px;border-radius:22px;box-shadow:var(--shadow)}.brand{font-size:23px;font-weight:800;letter-spacing:-.7px}.brand span{color:var(--accent)}.auth-card h1{font-size:25px;margin:32px 0 8px}.muted{color:var(--muted)}.field{display:grid;gap:7px;margin:16px 0}.field label{font-size:12px;font-weight:600;color:#626e83}.field input,.field select,.field textarea,.search{width:100%;border:1px solid var(--line);border-radius:10px;padding:12px 13px;background:#fff;outline:none;color:var(--ink)}.field input:focus,.field textarea:focus,.field select:focus,.search:focus{border-color:var(--accent)}.primary{background:var(--accent);color:white;border-radius:10px;padding:11px 16px;font-weight:600}.primary:hover{filter:brightness(.96)}.secondary{background:#f0f1f8;color:#4f5b73;border-radius:10px;padding:10px 14px;font-weight:600}.danger{color:var(--red);background:#fff0f2;border-radius:8px;padding:8px 10px}.auth-card .primary{width:100%;margin-top:8px;padding:13px}.auth-foot{margin-top:18px;text-align:center;color:var(--muted);font-size:12px}.app-shell{display:grid;grid-template-columns:245px 1fr;min-height:100vh}.sidebar{background:#171d35;color:#aab2cb;padding:25px 17px;display:flex;flex-direction:column}.sidebar .brand{color:#fff;padding:0 12px 35px}.nav-label{font-size:10px;letter-spacing:1.2px;text-transform:uppercase;color:#697493;padding:10px 13px}.nav{display:flex;align-items:center;gap:12px;padding:12px 13px;margin:3px 0;border-radius:9px;color:#aab2cb;text-decoration:none;cursor:pointer}.nav.active,.nav:hover{background:#2b3150;color:#fff}.nav .ico{width:18px;text-align:center}.side-user{margin-top:30px;padding:0 10px;font-size:12px;line-height:1.35;color:#fff}.side-user span{color:#7883a2}.logout-btn{margin: auto 0 5px !important;align-self:center;display:flex;align-items:center;justify-content:center;width:92px;min-height:32px;padding:7px 12px;border:0;border-radius:20px;background:#b43c47;color:#fff !important;font-size:12px;font-weight:600;line-height:1;text-decoration:none}.logout-btn:hover{background:#a8323d !important;color:#fff !important}.main{min-width:0}.topbar{height:76px;background:#fff;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:0 34px}.topbar h2{font-size:16px;margin:0}.user-pill{display:flex;align-items:center;gap:10px}.avatar{width:34px;height:34px;border-radius:11px;background:#e8eaff;color:var(--accent);display:grid;place-items:center;font-weight:700}.content{padding:30px 34px;max-width:1450px;margin:auto}.page-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:24px;gap:15px}.page-head h1{font-size:25px;margin:0 0 7px;letter-spacing:-.6px}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:17px;margin-bottom:24px}.stat,.panel{background:#fff;border:1px solid var(--line);border-radius:15px;box-shadow:var(--shadow)}.stat{padding:20px}.stat-top{display:flex;justify-content:space-between;color:var(--muted);font-size:12px}.stat-icon{width:34px;height:34px;border-radius:10px;background:var(--accent2);display:grid;place-items:center;color:var(--accent)}.stat-value{font-size:28px;font-weight:800;margin:15px 0 4px}.panel{padding:22px}.panel-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:17px}.panel-head h3{margin:0;font-size:15px}.table-wrap{overflow:auto}table{width:100%;border-collapse:collapse;white-space:nowrap}th{text-align:left;color:var(--muted);font-size:11px;font-weight:600;padding:12px;border-bottom:1px solid var(--line)}td{padding:14px 12px;border-bottom:1px solid #f0f2f7;font-size:12px}tr:last-child td{border-bottom:0}.tag{display:inline-block;padding:6px 9px;border-radius:20px;background:#f0f1f8;color:#68738a;font-size:10px;font-weight:600}.tag.green{background:#e8f7f1;color:var(--green)}.tag.blue{background:#eceeff;color:#555de0}.tag.orange{background:#fff4e7;color:#b87920}.toolbar{display:flex;gap:10px;margin-bottom:17px}.search{max-width:320px}.empty{text-align:center;color:var(--muted);padding:35px}.modal-back{position:fixed;inset:0;background:#11182b66;display:grid;place-items:center;padding:20px;z-index:5}.modal{background:#fff;border-radius:17px;padding:25px;width:min(520px,100%);max-height:90vh;overflow:auto;box-shadow:0 20px 70px #11182b33}.modal h3{margin:0 0 20px}.modal-actions{display:flex;justify-content:flex-end;gap:9px;margin-top:20px}.actions{display:flex;gap:7px}.link-btn{background:none;color:var(--accent);padding:5px;font-weight:600}.notice{padding:11px 13px;border-radius:9px;background:#fff1f1;color:#b33b4b;margin:12px 0;font-size:12px}.mobile-menu{display:none}@media(max-width:900px){.app-shell{grid-template-columns:1fr}.sidebar{display:none}.stats{grid-template-columns:repeat(2,1fr)}.content{padding:22px}.topbar{padding:0 22px}.mobile-menu{display:block}}@media(max-width:560px){.stats{grid-template-columns:1fr 1fr;gap:9px}.stat{padding:14px}.stat-value{font-size:23px}.content{padding:18px 13px}.topbar{height:64px;padding:0 14px}.page-head{align-items:flex-start;flex-direction:column}.panel{padding:13px}.auth-card{padding:27px}}
+
+
+/* Dashboard layout aligned to the desktop Figma frame */
+.dashboard-grid{display:grid;grid-template-columns:minmax(0,3.15fr) minmax(250px,1fr);gap:18px;align-items:start;width:100%}
+.dashboard-deals{min-width:0;min-height:394px}
+.dashboard-deals .panel-head{margin-bottom:17px}
+.dashboard-deals tbody td{padding-top:25px;padding-bottom:25px}
+.dashboard-tasks{min-width:0;padding:22px 23px;min-height:255px}
+.dashboard-tasks .panel-head{margin-bottom:8px}
+.team-task-list{display:grid;grid-template-columns:minmax(0,1fr)}
+.team-task{padding:10px 0;border-bottom:1px solid var(--line)}
+.team-task:last-child{border-bottom:0}
+.team-task-title{font-size:13px;font-weight:500;line-height:1.45;color:var(--ink);overflow-wrap:anywhere}
+.team-task-date{margin-top:4px;font-size:11px;line-height:1.35;color:var(--muted)}
+.team-task-empty{padding:22px 0}
+
+
+/* Final desktop dashboard corrections: force the Figma two-column layout and bottom logout placement. */
+.app-shell > .sidebar { min-height: 100vh; }
+.app-shell > .sidebar > .logout-btn {
+  margin-top: auto !important;
+  margin-right: auto !important;
+  margin-bottom: 5px !important;
+  margin-left: auto !important;
+  flex: 0 0 auto;
+}
+.content > .dashboard-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 3.15fr) minmax(250px, 1fr);
+  align-items: start;
+  gap: 18px;
+  width: 100%;
+}
+.content > .dashboard-grid > .dashboard-deals,
+.content > .dashboard-grid > .dashboard-tasks {
+  min-width: 0;
+}
+.content > .dashboard-grid > .dashboard-tasks {
+  min-height: 255px;
+  padding: 22px 23px;
+}
+.dashboard-tasks .panel-head { margin-bottom: 8px; }
+.team-task-list { display: grid; grid-template-columns: minmax(0, 1fr); }
+.team-task { padding: 10px 0; border-bottom: 1px solid var(--line); }
+.team-task:last-child { border-bottom: 0; }
+.team-task-title {
+  color: var(--ink); font-size: 13px; font-weight: 500;
+  line-height: 1.45; overflow-wrap: anywhere;
+}
+.team-task-date { margin-top: 4px; color: var(--muted); font-size: 11px; line-height: 1.35; }
